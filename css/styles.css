@@ -1,0 +1,74 @@
+/* ====== Basic Style ====== */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #ffe6f0;  
+    color: #333;
+}
+
+
+h1 {
+    text-align: center;
+    color: #2e8b57; 
+}
+
+
+ul {
+    list-style: none;
+    padding: 0;
+    text-align: center;
+}
+
+ul li {
+    display: inline;
+    margin-right: 15px;
+}
+
+a {
+    text-decoration: none;
+    color: #2e8b57;  
+    font-weight: bold;
+}
+
+a:hover {
+    color: #ff69b4;  
+}
+
+
+h2 {
+    margin-top: 30px;
+    color: #ff1493;  /* deep pink */
+    border-bottom: 2px solid #2e8b57;  
+    padding-bottom: 5px;
+}
+
+
+img {
+    border-radius: 10px;
+    border: 2px solid #2e8b57;  
+}
+
+
+button {
+    padding: 5px 10px;
+    cursor: pointer;
+    background-color: #ff69b4;  
+    color: white;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #2e8b57;
+
+
+input, textarea {
+    width: 200px;
+    padding: 5px;
+    border: 2px solid #2e8b57;  
+    border-radius: 5px;
+}
+
+input:focus, textarea:focus {
+    border-color: #ff1493;  
+    outline: none;
+}
